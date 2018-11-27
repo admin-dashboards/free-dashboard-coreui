@@ -2,9 +2,9 @@
   "name": "coreui-react",
   "version": "1.0.0-alpha.6",
   "description": "CoreUI React Open Source Bootstrap Admin Template",
-  "author": "Łukasz Holeczek <lukasz@holeczek.pl>",
+  "author": "\u0141ukasz Holeczek <lukasz@holeczek.pl>",
   "url": "http://coreui.io",
-  "copyright": "Copyright 2017 creativeLabs Łukasz Holeczek",
+  "copyright": "Copyright 2017 creativeLabs \u0141ukasz Holeczek",
   "license": "MIT",
   "private": true,
   "homepage": ".",
@@ -46,9 +46,9 @@
     "simple-line-icons": "^2.4.1"
   },
   "scripts": {
-    "dev": "webpack -d --progress --watch",
-    "start": "webpack-dev-server --env.dev --open --hot --progress --colors --inline",
-    "build": "webpack -p --progress",
+    "dev": "node init && webpack -d --progress --watch",
+    "start": "node init && webpack-dev-server --env.dev --open --hot --progress --colors --inline",
+    "build": "node init && webpack -p --progress",
     "clean": "rimraf ./build"
   },
   "engines": {

@@ -33,7 +33,7 @@
   },
   "scripts": {
     "gulp": "gulp",
-    "build": "gulp build:dist",
+    "build": "node init && gulp build:dist",
     "serve": "gulp serve",
     "serve-dist": "gulp serve:dist"
   },
@@ -47,8 +47,8 @@
     "Android >= 4.4",
     "Opera >= 30"
   ],
-  "author": "Łukasz Holeczek",
+  "author": "\u0141ukasz Holeczek",
   "homepage": "http://coreui.io",
-  "copyright": "Copyright 2018 creativeLabs Łukasz Holeczek",
+  "copyright": "Copyright 2018 creativeLabs \u0141ukasz Holeczek",
   "license": "MIT"
 }

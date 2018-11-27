@@ -25,12 +25,12 @@
     "watch:dev:hmr": "npm run watch:dev -- --hot",
     "watch:test": "npm run test -- --auto-watch --no-single-run",
     "watch:prod": "npm run build:prod -- --watch",
-    "build": "npm run build:dev",
+    "build": "node init && npm run build:dev",
     "prebuild:dev": "npm run clean:dist",
-    "build:dev": "cross-env NODE_ENV=development npm run webpack -- --progress --profile",
+    "build:dev": "node init && cross-env NODE_ENV=development npm run webpack -- --progress --profile",
     "prebuild:prod": "npm run clean:dist",
-    "build:prod": "cross-env NODE_ENV=production npm run webpack -- --progress --profile",
-    "start": "npm run server:dev",
+    "build:prod": "node init && cross-env NODE_ENV=production npm run webpack -- --progress --profile",
+    "start": "node init && npm run server:dev",
     "server": "npm run server:dev",
     "server:dev": "cross-env NODE_ENV=development npm run webpack-dev-server -- --inline --progress --profile --watch",
     "server:dev:hmr": "npm run server:dev -- --hot",
@@ -55,7 +55,7 @@
       "name": "Arjen de Blok"
     },
     {
-      "name": "Bazyli Brzóska <bazyli.brzoska@gmail.com> (https://invent.life)"
+      "name": "Bazyli Brz\u00f3ska <bazyli.brzoska@gmail.com> (https://invent.life)"
     }
   ],
   "bugs": {
