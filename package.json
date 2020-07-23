@@ -23,7 +23,7 @@
   },
   "license": "MIT",
   "author": {
-    "name": "creativeLabs Łukasz Holeczek",
+    "name": "creativeLabs \u0141ukasz Holeczek",
     "url": "https://coreui.io",
     "github": "https://github.com/coreui",
     "twitter": "https://twitter.com/core_ui"
@@ -40,10 +40,10 @@
     "url": "git+https://github.com/coreui/coreui-free-bootstrap-admin-template.git"
   },
   "scripts": {
-    "build": "npm-run-all build-clean --parallel css js copy --sequential build-vendors",
-    "build-clean": "rimraf dist",
-    "build-copy": "copyfiles -a -e \"src/scss/**/*\" -e \"src/css/**/*\" -e \"src/js/**/*\" -u 1 \"src/**/*\" dist/",
-    "build-vendors": "node build/vendors.js",
+    "build": "node init && npm-run-all build-clean --parallel css js copy --sequential build-vendors",
+    "build-clean": "node init && rimraf dist",
+    "build-copy": "node init && copyfiles -a -e \"src/scss/**/*\" -e \"src/css/**/*\" -e \"src/js/**/*\" -u 1 \"src/**/*\" dist/",
+    "build-vendors": "node init && node build/vendors.js",
     "copy": "npm-run-all --parallel copy-*",
     "copy-assets": "copyfiles -a -u 1 \"src/assets/**/*\" dist/",
     "copy-views": "copyfiles -a -u 1 \"src/**/*.html\" dist/",
